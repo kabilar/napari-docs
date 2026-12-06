@@ -7,7 +7,7 @@ PRs include a benchmark in order to clearly depict the use-case that is being
 optimized for.
 
 In this section we will review how to setup the benchmarks,
-and three commands `asv dev`, `asv run` and `asv continuous`.
+and two commands `asv run` and `asv continuous`.
 
 ## Prerequisites
 
@@ -85,11 +85,11 @@ Prior to running the true benchmark, it is often worthwhile to test that the
 code is free of typos. To do so, you may use the command:
 
 ```bash
-asv dev -b ViewImageSuite
+asv run --python=same --quick --show-stderr --dry-run -b ViewImageSuite
 ```
 
-Where the `ViewImageSuite` above will be run once in your current environment
-to test that everything is in order.
+Where the `ViewImageSuite` above will be run once in your current environment,
+without saving the results, to test that everything is in order.
 
 ## Running your benchmark
 
