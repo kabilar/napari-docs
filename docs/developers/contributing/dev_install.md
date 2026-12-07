@@ -2,6 +2,21 @@
 
 ## Setting up a development installation
 
+````{tip}
+If you only want to test a pull request (PR), you don't need a full development
+installation. Instead, in a fresh virtual environment, install napari directly
+from the PR, replacing `<PR-number>` with the number of the PR:
+
+```sh
+pip install "napari[all] @ git+https://github.com/napari/napari.git@refs/pull/<PR-number>/merge"
+```
+
+This installs the PR merged into the current `main` branch. pip may warn that it
+did not find a branch or tag named `refs/pull/<PR-number>/merge`, but the
+install still works. If the install fails, for example because the PR has merge
+conflicts, use `head` instead of `merge` to install the PR's own changes.
+````
+
 In order to make changes to `napari`, you will need to
 [fork](https://docs.github.com/en/get-started/exploring-projects-on-github/contributing-to-a-project)
 the [repository](https://github.com/napari/napari). If you are not familiar
