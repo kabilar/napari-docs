@@ -66,6 +66,19 @@ settings back to default using the terminal command:
 napari --reset
 ```
 
+To check whether an issue is caused by your settings without resetting them,
+on macOS and Linux you can instead launch napari with the default settings by
+setting the `NAPARI_CONFIG` environment variable to an empty value:
+
+```bash
+NAPARI_CONFIG="" napari
+```
+
+When `NAPARI_CONFIG` is empty, napari doesn't read or save a settings file, so
+your saved settings are left unchanged. You can also set `NAPARI_CONFIG` to the
+path of a settings file (ending in `.yaml` or `.json`) to use that file instead
+of the default one.
+
 ### torch + rosetta + napari crashes Python
 
 In some cases, when using napari on Mac M1 using Rosetta you may experience
